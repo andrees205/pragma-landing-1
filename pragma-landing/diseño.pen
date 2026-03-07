@@ -1,0 +1,2331 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "8OwHJ",
+      "x": 0,
+      "y": 0,
+      "name": "Pragma Medicamentos — Landing Page",
+      "width": 1440,
+      "fill": "#FFFFFF",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "CTyFj",
+          "name": "Header/Nav",
+          "width": "fill_container",
+          "height": 72,
+          "fill": "#008100",
+          "padding": [
+            0,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "su5IK",
+              "name": "Logo Area",
+              "height": "fill_container",
+              "gap": 10,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "iV5GD",
+                  "name": "Pill Icon",
+                  "width": 36,
+                  "height": 36,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 18,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "8H3a3",
+                      "name": "pillCheck",
+                      "fill": "#008100",
+                      "content": "✓",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "bold"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "KsESO",
+                  "name": "Logo Texts",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FIZTq",
+                      "name": "farmaciaText",
+                      "fill": "#00C100",
+                      "content": "FARMACIA",
+                      "fontFamily": "Inter",
+                      "fontSize": 10,
+                      "fontWeight": "bold",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "TJTwl",
+                      "name": "pragmaText",
+                      "fill": "#FFFFFF",
+                      "content": "PRAGMA",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "bold",
+                      "letterSpacing": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "xFBvD",
+              "name": "navSpacer",
+              "width": "fill_container",
+              "height": 1,
+              "fill": "transparent"
+            },
+            {
+              "type": "frame",
+              "id": "eqKI4",
+              "name": "Nav Links",
+              "height": "fill_container",
+              "gap": 36,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Eawg8",
+                  "name": "link1",
+                  "fill": "#FFFFFF",
+                  "content": "Inicio",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "lTnGU",
+                  "name": "link2",
+                  "fill": "#FFFFFF",
+                  "content": "Nosotros",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "O8q4x",
+                  "name": "link3",
+                  "fill": "#FFFFFF",
+                  "content": "Ventajas",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "XhFSZ",
+                  "name": "link4",
+                  "fill": "#FFFFFF",
+                  "content": "Rutas",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "kWNEp",
+              "name": "CTA Nav",
+              "fill": "#00C100",
+              "cornerRadius": 4,
+              "padding": [
+                8,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "MtiiO",
+                  "name": "ctaNavText",
+                  "fill": "#FFFFFF",
+                  "content": "Contáctanos",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "bold"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "VxSFh",
+          "name": "Hero Section",
+          "width": "fill_container",
+          "height": 680,
+          "fill": "#000000",
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Xn5Us",
+              "name": "Hero BG",
+              "metadata": {
+                "type": "unsplash",
+                "username": "robert2301",
+                "link": "https://unsplash.com/@robert2301",
+                "author": "Robert Ruggiero"
+              },
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#000000CC",
+              "layout": "vertical",
+              "padding": [
+                0,
+                80
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "eNAGD",
+                  "name": "Hero Content",
+                  "width": 860,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "44Hfb",
+                      "name": "Hero Badge",
+                      "fill": "#008100",
+                      "cornerRadius": 20,
+                      "gap": 8,
+                      "padding": [
+                        6,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "XHo1f",
+                          "name": "heroPillDot",
+                          "width": 8,
+                          "height": 8,
+                          "fill": "#00C100",
+                          "cornerRadius": 4
+                        },
+                        {
+                          "type": "text",
+                          "id": "Aewa7",
+                          "name": "heroPillText",
+                          "fill": "#FFFFFF",
+                          "content": "Distribuidora Farmacéutica de Confianza · Desde 2011",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "IaFXV",
+                      "name": "Hero Title",
+                      "fill": "#FFFFFF",
+                      "content": "Facilitamos el acceso a\nmedicamentos al por mayor",
+                      "lineHeight": 1.1,
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 64,
+                      "fontWeight": "bold",
+                      "fontStyle": "italic"
+                    },
+                    {
+                      "type": "text",
+                      "id": "9hn0x",
+                      "name": "Hero Sub",
+                      "fill": "#CCCCCC",
+                      "content": "Soluciones a la medida para farmacias y negocios.\nMás de 13 años de experiencia y precios competitivos.",
+                      "lineHeight": 1.5,
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "j80Wh",
+                      "name": "Hero CTAs",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "33m8P",
+                          "name": "CTA Primary",
+                          "fill": "#00C100",
+                          "cornerRadius": 6,
+                          "padding": [
+                            16,
+                            36
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Wd2X3",
+                              "name": "heroCTA1Text",
+                              "fill": "#FFFFFF",
+                              "content": "Contáctanos Hoy",
+                              "fontFamily": "Inter",
+                              "fontSize": 16,
+                              "fontWeight": "bold"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "4DZVd",
+                          "name": "CTA Secondary",
+                          "fill": "transparent",
+                          "cornerRadius": 6,
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": 0,
+                            "fill": "#FFFFFF"
+                          },
+                          "padding": [
+                            16,
+                            36
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "1i1vq",
+                              "name": "heroCTA2Text",
+                              "fill": "#FFFFFF",
+                              "content": "Ver Catálogo",
+                              "fontFamily": "Inter",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "oRYO9",
+          "name": "About Us",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "gap": 80,
+          "padding": 80,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "AKXyI",
+              "name": "About Left",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "1YmFk",
+                  "name": "About Label",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "bXooH",
+                      "name": "aboutLabelLine",
+                      "width": 40,
+                      "height": 3,
+                      "fill": "#00C100"
+                    },
+                    {
+                      "type": "text",
+                      "id": "06quP",
+                      "name": "aboutLabelText",
+                      "fill": "#008100",
+                      "content": "NUESTRA HISTORIA",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "bold",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "vmID2",
+                  "name": "About Title",
+                  "fill": "#000000",
+                  "content": "Más de 13 años\nsirviendo a El Salvador",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Inter",
+                  "fontSize": 44,
+                  "fontWeight": "bold",
+                  "fontStyle": "italic"
+                },
+                {
+                  "type": "text",
+                  "id": "vndh5",
+                  "name": "About Body 1",
+                  "fill": "#444444",
+                  "content": "Fundada en 2011 en Santa Ana, Pragma Medicamentos nació de la necesidad de garantizar el acceso a medicamentos de calidad para farmacias y negocios. Con respeto, compromiso y excelencia como pilares, hemos construido una red de confianza con los mejores laboratorios.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "UXfTl",
+                  "name": "About Body 2",
+                  "fill": "#444444",
+                  "content": "Hoy somos un referente en las zonas oriental y central del país, con proyección hacia Centroamérica. Nuestras alianzas estratégicas nos permiten ofrecer un catálogo amplio, precios competitivos y soluciones a la medida.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "8JRoH",
+                  "name": "About Stats",
+                  "gap": 40,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "HEqhK",
+                      "name": "Stat 1",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MBhFK",
+                          "name": "stat1Num",
+                          "fill": "#008100",
+                          "content": "13+",
+                          "fontFamily": "Inter",
+                          "fontSize": 40,
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "69tjB",
+                          "name": "stat1Label",
+                          "fill": "#666666",
+                          "content": "Años de experiencia",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "aVnZO",
+                      "name": "Stat 2",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "dtD9c",
+                          "name": "stat2Num",
+                          "fill": "#008100",
+                          "content": "500+",
+                          "fontFamily": "Inter",
+                          "fontSize": 40,
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "EiDEH",
+                          "name": "stat2Label",
+                          "fill": "#666666",
+                          "content": "Productos en catálogo",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "1lN3z",
+                      "name": "Stat 3",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "JWe4Y",
+                          "name": "stat3Num",
+                          "fill": "#008100",
+                          "content": "2",
+                          "fontFamily": "Inter",
+                          "fontSize": 40,
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "RSrrE",
+                          "name": "stat3Label",
+                          "fill": "#666666",
+                          "content": "Zonas de cobertura",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "VeofY",
+              "name": "About Right",
+              "metadata": {
+                "type": "unsplash",
+                "username": "ikshanaproductions",
+                "link": "https://unsplash.com/@ikshanaproductions",
+                "author": "iKshana Productions"
+              },
+              "width": 520,
+              "height": 480,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1745685960006-d5e606c4a5d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzI4NjA0ODF8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              },
+              "cornerRadius": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "AE9gk",
+                  "name": "About Badge",
+                  "fill": "#008100",
+                  "cornerRadius": 8,
+                  "gap": 8,
+                  "padding": [
+                    10,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wqQvO",
+                      "name": "aboutBadgeText",
+                      "fill": "#FFFFFF",
+                      "content": "Santa Ana, El Salvador",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ZjYfE",
+          "name": "Advantages Section",
+          "width": "fill_container",
+          "fill": "#F5F5F5",
+          "layout": "vertical",
+          "gap": 56,
+          "padding": 80,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "KxGya",
+              "name": "Adv Header",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "C1DJ0",
+                  "name": "advLabel",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "soZb4",
+                      "name": "advLabelLine1",
+                      "width": 40,
+                      "height": 3,
+                      "fill": "#00C100"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mLoYd",
+                      "name": "advLabelText",
+                      "fill": "#008100",
+                      "content": "POR QUÉ ELEGIRNOS",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "bold",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "S5JLi",
+                      "name": "advLabelLine2",
+                      "width": 40,
+                      "height": 3,
+                      "fill": "#00C100"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "2eqIU",
+                  "name": "Adv Title",
+                  "fill": "#000000",
+                  "content": "Ventajas que nos diferencian",
+                  "lineHeight": 1.1,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 44,
+                  "fontWeight": "bold",
+                  "fontStyle": "italic"
+                },
+                {
+                  "type": "text",
+                  "id": "WAXMr",
+                  "name": "advSub",
+                  "fill": "#555555",
+                  "content": "Construimos relaciones de largo plazo con farmacias y negocios a través de un servicio integral y confiable.",
+                  "lineHeight": 1.5,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nh36G",
+              "name": "Adv Grid",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "dStIs",
+                  "name": "Card Mayoreo",
+                  "width": 380,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 0,
+                    "fill": "#E0E0E0"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "t8pgA",
+                      "name": "card1Icon",
+                      "width": 52,
+                      "height": 52,
+                      "fill": "#E8F5E8",
+                      "cornerRadius": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "uCd7P",
+                          "name": "card1IconSvg",
+                          "width": 28,
+                          "height": 28,
+                          "iconFontName": "tag",
+                          "iconFontFamily": "lucide",
+                          "fill": "#008100"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "v6Mh8",
+                      "name": "card1Title",
+                      "fill": "#000000",
+                      "content": "Precios de mayoreo",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "3n1Tf",
+                      "name": "card1Desc",
+                      "fill": "#555555",
+                      "content": "Precios altamente competitivos diseñados para el canal mayorista. Maximiza tu margen de ganancia con cada pedido.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "8wdZi",
+                  "name": "Card Gama",
+                  "width": 380,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 0,
+                    "fill": "#E0E0E0"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "X5NVi",
+                      "name": "card2Icon",
+                      "width": 52,
+                      "height": 52,
+                      "fill": "#E8F5E8",
+                      "cornerRadius": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "doUWb",
+                          "name": "card2IconSvg",
+                          "width": 28,
+                          "height": 28,
+                          "iconFontName": "package",
+                          "iconFontFamily": "lucide",
+                          "fill": "#008100"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "EGrFG",
+                      "name": "card2Title",
+                      "fill": "#000000",
+                      "content": "Amplia gama de productos",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "SZf74",
+                      "name": "card2Desc",
+                      "fill": "#555555",
+                      "content": "Catálogo completo gracias a alianzas con múltiples laboratorios confiables. Encuentra todo lo que tu negocio necesita en un solo proveedor.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Wt71i",
+                  "name": "Card Entregas",
+                  "width": 380,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 0,
+                    "fill": "#E0E0E0"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "PeYIf",
+                      "name": "card3Icon",
+                      "width": 52,
+                      "height": 52,
+                      "fill": "#E8F5E8",
+                      "cornerRadius": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "7ncPm",
+                          "name": "card3IconSvg",
+                          "width": 28,
+                          "height": 28,
+                          "iconFontName": "truck",
+                          "iconFontFamily": "lucide",
+                          "fill": "#008100"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "tQXfs",
+                      "name": "card3Title",
+                      "fill": "#000000",
+                      "content": "Entregas ágiles y seguras",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "GcQXh",
+                      "name": "card3Desc",
+                      "fill": "#555555",
+                      "content": "Rutas semanales directas a tu negocio con seguimiento garantizado. Puntualidad y seguridad en cada entrega, sin excepciones.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "B1dCh",
+                  "name": "Card Atencion",
+                  "width": 380,
+                  "fill": "#00C100",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "YckFG",
+                      "name": "card4Icon",
+                      "width": 52,
+                      "height": 52,
+                      "fill": "#008100",
+                      "cornerRadius": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "CtiBc",
+                          "name": "card4IconSvg",
+                          "width": 28,
+                          "height": 28,
+                          "iconFontName": "headphones",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "TYSKT",
+                      "name": "card4Title",
+                      "fill": "#FFFFFF",
+                      "content": "Atención personalizada 24/7",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "IHPzz",
+                      "name": "card4Desc",
+                      "fill": "#E0FFE0",
+                      "content": "Un equipo dedicado que conoce tu negocio y está disponible para resolver tus necesidades en cualquier momento.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Z0MY9",
+                  "name": "Card Laboratorios",
+                  "width": 380,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 0,
+                    "fill": "#E0E0E0"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "rlip7",
+                      "name": "card5Icon",
+                      "width": 52,
+                      "height": 52,
+                      "fill": "#E8F5E8",
+                      "cornerRadius": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "5qPvN",
+                          "name": "card5IconSvg",
+                          "width": 28,
+                          "height": 28,
+                          "iconFontName": "flask-conical",
+                          "iconFontFamily": "lucide",
+                          "fill": "#008100"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "sYV7i",
+                      "name": "card5Title",
+                      "fill": "#000000",
+                      "content": "Alianzas con laboratorios confiables",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NU0r8",
+                      "name": "card5Desc",
+                      "fill": "#555555",
+                      "content": "Trabajamos únicamente con laboratorios certificados y de reconocida trayectoria, garantizando la calidad de cada producto.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "B3JbL",
+          "name": "Routes Section",
+          "width": "fill_container",
+          "fill": "#008100",
+          "gap": 80,
+          "padding": 80,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "uSVDu",
+              "name": "Routes Left",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 28,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "6PfWH",
+                  "name": "routesLabel",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "dNFL2",
+                      "name": "routesLabelLine",
+                      "width": 40,
+                      "height": 3,
+                      "fill": "#00C100"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UnS63",
+                      "name": "routesLabelText",
+                      "fill": "#00C100",
+                      "content": "RUTAS Y SEGUIMIENTO",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "bold",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "hWr74",
+                  "name": "routesTitle",
+                  "fill": "#FFFFFF",
+                  "content": "Visitamos tu negocio\ncada semana",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Inter",
+                  "fontSize": 44,
+                  "fontWeight": "bold",
+                  "fontStyle": "italic"
+                },
+                {
+                  "type": "text",
+                  "id": "sZQYS",
+                  "name": "routesDesc",
+                  "fill": "#C8EEC8",
+                  "content": "Nuestros representantes realizan visitas semanales a tu farmacia o negocio para entender tus necesidades, hacer seguimiento de inventario y garantizar que nunca te quedes sin los medicamentos que tus clientes necesitan.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Inter",
+                  "fontSize": 17,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "SJoXG",
+                  "name": "Routes Features",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "iBbwI",
+                      "name": "feat1",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "bYvTe",
+                          "name": "feat1Check",
+                          "width": 28,
+                          "height": 28,
+                          "fill": "#00C100",
+                          "cornerRadius": 14,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "W2qTU",
+                              "name": "feat1Icon",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "check",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "hE7T2",
+                          "name": "feat1Text",
+                          "fill": "#FFFFFF",
+                          "content": "Visitas personalizadas cada semana",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kPi3r",
+                      "name": "feat2",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "stn6X",
+                          "name": "feat2Check",
+                          "width": 28,
+                          "height": 28,
+                          "fill": "#00C100",
+                          "cornerRadius": 14,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "polFQ",
+                              "name": "feat2Icon",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "check",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "lwGES",
+                          "name": "feat2Text",
+                          "fill": "#FFFFFF",
+                          "content": "Seguimiento activo del mercado",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "8Vc4f",
+                      "name": "feat3",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "2iaLP",
+                          "name": "feat3Check",
+                          "width": 28,
+                          "height": 28,
+                          "fill": "#00C100",
+                          "cornerRadius": 14,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "5BmTB",
+                              "name": "feat3Icon",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "check",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "Jt5r4",
+                          "name": "feat3Text",
+                          "fill": "#FFFFFF",
+                          "content": "Cobertura en zonas oriental y central",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "SeNs8",
+              "name": "Routes Right",
+              "width": 500,
+              "height": 440,
+              "fill": "#006800",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 32,
+              "padding": 40,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "SEOoM",
+                  "name": "truckIconBg",
+                  "width": 100,
+                  "height": 100,
+                  "fill": "#00C100",
+                  "cornerRadius": 50,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "avQ89",
+                      "name": "truckIcon",
+                      "width": 52,
+                      "height": 52,
+                      "iconFontName": "truck",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "9kpQ4",
+                  "name": "routesRightTitle",
+                  "fill": "#FFFFFF",
+                  "content": "Tu proveedor\na domicilio",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 28,
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "GRWOd",
+                  "name": "routesRightSub",
+                  "fill": "#A8D8A8",
+                  "content": "Llegamos a tu farmacia con todo el inventario que necesitas. Planifica tus compras con nuestra visita semanal.",
+                  "lineHeight": 1.6,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "xIhJa",
+                  "name": "Coverage Badges",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "smx2I",
+                      "name": "badge1",
+                      "fill": "#00C100",
+                      "cornerRadius": 20,
+                      "padding": [
+                        8,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Z6sH2",
+                          "name": "badge1Text",
+                          "fill": "#FFFFFF",
+                          "content": "Zona Oriental",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "5hwIg",
+                      "name": "badge2",
+                      "fill": "#00C100",
+                      "cornerRadius": 20,
+                      "padding": [
+                        8,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "xiQ46",
+                          "name": "badge2Text",
+                          "fill": "#FFFFFF",
+                          "content": "Zona Central",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ui824",
+          "name": "CTA Banner",
+          "width": "fill_container",
+          "fill": "#00C100",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": [
+            64,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "MACeV",
+              "name": "ctaBannerTitle",
+              "fill": "#FFFFFF",
+              "content": "¿Listo para hacer crecer tu farmacia?",
+              "lineHeight": 1.1,
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 44,
+              "fontWeight": "bold",
+              "fontStyle": "italic"
+            },
+            {
+              "type": "text",
+              "id": "AGrl4",
+              "name": "ctaBannerSub",
+              "fill": "#E0FFE0",
+              "content": "Únete a las farmacias y negocios que ya confían en Pragma Medicamentos para su abastecimiento.",
+              "lineHeight": 1.5,
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "PFZDX",
+              "name": "ctaBannerBtn",
+              "fill": "#000000",
+              "cornerRadius": 6,
+              "padding": [
+                16,
+                40
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "r4z2O",
+                  "name": "ctaBannerBtnText",
+                  "fill": "#FFFFFF",
+                  "content": "Contáctanos Hoy",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "bold"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Ty489",
+          "name": "Contact Section",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "gap": 80,
+          "padding": 80,
+          "children": [
+            {
+              "type": "frame",
+              "id": "6dpB2",
+              "name": "Contact Left",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 28,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "1JyO8",
+                  "name": "contactLabel",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "LVmEO",
+                      "name": "contactLabelLine",
+                      "width": 40,
+                      "height": 3,
+                      "fill": "#00C100"
+                    },
+                    {
+                      "type": "text",
+                      "id": "6uFcU",
+                      "name": "contactLabelText",
+                      "fill": "#008100",
+                      "content": "CONTÁCTANOS",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "bold",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "3vkPL",
+                  "name": "contactTitle",
+                  "fill": "#000000",
+                  "content": "Hablemos de tu\nnegocio hoy",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Inter",
+                  "fontSize": 44,
+                  "fontWeight": "bold",
+                  "fontStyle": "italic"
+                },
+                {
+                  "type": "text",
+                  "id": "YQgR4",
+                  "name": "contactDesc",
+                  "fill": "#555555",
+                  "content": "Estamos listos para atenderte. Contáctanos por cualquiera de nuestros canales y un representante te responderá a la brevedad.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "cDjXF",
+                  "name": "Contact Info",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "e37k3",
+                      "name": "info1",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "r1G96",
+                          "name": "info1IconBg",
+                          "width": 44,
+                          "height": 44,
+                          "fill": "#E8F5E8",
+                          "cornerRadius": 22,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "egJ4A",
+                              "name": "info1Icon",
+                              "width": 22,
+                              "height": 22,
+                              "iconFontName": "map-pin",
+                              "iconFontFamily": "lucide",
+                              "fill": "#008100"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "9XhXB",
+                          "name": "info1Texts",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "sjrki",
+                              "name": "info1Label",
+                              "fill": "#888888",
+                              "content": "Dirección",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "bold",
+                              "letterSpacing": 1
+                            },
+                            {
+                              "type": "text",
+                              "id": "RvJyu",
+                              "name": "info1Value",
+                              "fill": "#222222",
+                              "content": "Santa Ana centro, Calle frente a parque colón, El Salvador",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yRMjK",
+                      "name": "info2",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "yUEJV",
+                          "name": "info2IconBg",
+                          "width": 44,
+                          "height": 44,
+                          "fill": "#E8F5E8",
+                          "cornerRadius": 22,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "aHYyK",
+                              "name": "info2Icon",
+                              "width": 22,
+                              "height": 22,
+                              "iconFontName": "timer",
+                              "iconFontFamily": "lucide",
+                              "fill": "#008100"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "NThVv",
+                          "name": "info2Texts",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "N2ohT",
+                              "name": "info2Label",
+                              "fill": "#888888",
+                              "content": "Horario",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "bold",
+                              "letterSpacing": 1
+                            },
+                            {
+                              "type": "text",
+                              "id": "80vlm",
+                              "name": "info2Value",
+                              "fill": "#222222",
+                              "content": "L-V: 8:00am – 6:00pm  |  Sábados: 8:00am – 3:00pm",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qL8YP",
+                      "name": "info3",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "vmjS6",
+                          "name": "info3IconBg",
+                          "width": 44,
+                          "height": 44,
+                          "fill": "#E8F5E8",
+                          "cornerRadius": 22,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "SOPp5",
+                              "name": "info3Icon",
+                              "width": 22,
+                              "height": 22,
+                              "iconFontName": "phone",
+                              "iconFontFamily": "lucide",
+                              "fill": "#008100"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CRLhr",
+                          "name": "info3Texts",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "gcB5f",
+                              "name": "info3Label",
+                              "fill": "#888888",
+                              "content": "Teléfonos",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "bold",
+                              "letterSpacing": 1
+                            },
+                            {
+                              "type": "text",
+                              "id": "HJgAB",
+                              "name": "info3Value",
+                              "fill": "#222222",
+                              "content": "+503 7822-0667  /  +503 6433-3023",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Cn6O0",
+                      "name": "info4",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "uVEmD",
+                          "name": "info4IconBg",
+                          "width": 44,
+                          "height": 44,
+                          "fill": "#E8F5E8",
+                          "cornerRadius": 22,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "w44Mi",
+                              "name": "info4Icon",
+                              "width": 22,
+                              "height": 22,
+                              "iconFontName": "mail",
+                              "iconFontFamily": "lucide",
+                              "fill": "#008100"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "9DJ4S",
+                          "name": "info4Texts",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "NNonY",
+                              "name": "info4Label",
+                              "fill": "#888888",
+                              "content": "Email",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "bold",
+                              "letterSpacing": 1
+                            },
+                            {
+                              "type": "text",
+                              "id": "TxMMU",
+                              "name": "info4Value",
+                              "fill": "#222222",
+                              "content": "pragma@gmail.com",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ofyBX",
+              "name": "Contact Right",
+              "width": 480,
+              "fill": "#F9F9F9",
+              "cornerRadius": 12,
+              "stroke": {
+                "align": "inside",
+                "thickness": 0,
+                "fill": "#E8E8E8"
+              },
+              "layout": "vertical",
+              "gap": 20,
+              "padding": 40,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "abhdw",
+                  "name": "formTitle",
+                  "fill": "#000000",
+                  "content": "Envíanos un mensaje",
+                  "fontFamily": "Inter",
+                  "fontSize": 22,
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "8kqwO",
+                  "name": "formSub",
+                  "fill": "#666666",
+                  "content": "Completa el formulario y te contactaremos en menos de 24 horas.",
+                  "lineHeight": 1.5,
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "58gEd",
+                  "name": "formRow",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "CPhnv",
+                      "name": "inputNombre",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "v07X0",
+                          "name": "inputNombreLabel",
+                          "fill": "#444444",
+                          "content": "Nombre",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "mSOGh",
+                          "name": "inputNombreField",
+                          "width": "fill_container",
+                          "height": 40,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 6,
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": 0,
+                            "fill": "#CCCCCC"
+                          },
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "yNutB",
+                              "name": "inputNombrePlaceholder",
+                              "fill": "#AAAAAA",
+                              "content": "Tu nombre",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OU4g6",
+                      "name": "inputNegocio",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "4z3Bw",
+                          "name": "inputNegocioLabel",
+                          "fill": "#444444",
+                          "content": "Negocio",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "sSRrW",
+                          "name": "inputNegocioField",
+                          "width": "fill_container",
+                          "height": 40,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 6,
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": 0,
+                            "fill": "#CCCCCC"
+                          },
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ymTam",
+                              "name": "inputNegocioPlaceholder",
+                              "fill": "#AAAAAA",
+                              "content": "Nombre del negocio",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "aPE7s",
+                  "name": "inputTel",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "A7Kpq",
+                      "name": "inputTelLabel",
+                      "fill": "#444444",
+                      "content": "Teléfono",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iqsD8",
+                      "name": "inputTelField",
+                      "width": "fill_container",
+                      "height": 40,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 6,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 0,
+                        "fill": "#CCCCCC"
+                      },
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "BRfuu",
+                          "name": "inputTelPlaceholder",
+                          "fill": "#AAAAAA",
+                          "content": "+503 0000-0000",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YS4Bh",
+                  "name": "inputMsg",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "nU6Xj",
+                      "name": "inputMsgLabel",
+                      "fill": "#444444",
+                      "content": "Mensaje",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vD1f3",
+                      "name": "inputMsgField",
+                      "width": "fill_container",
+                      "height": 100,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 6,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 0,
+                        "fill": "#CCCCCC"
+                      },
+                      "layout": "vertical",
+                      "padding": [
+                        10,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "vQZWm",
+                          "name": "inputMsgPlaceholder",
+                          "fill": "#AAAAAA",
+                          "content": "¿En qué podemos ayudarte?",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "2x69m",
+                  "name": "formBtn",
+                  "width": "fill_container",
+                  "height": 48,
+                  "fill": "#008100",
+                  "cornerRadius": 6,
+                  "gap": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pXKxv",
+                      "name": "formBtnText",
+                      "fill": "#FFFFFF",
+                      "content": "Enviar Mensaje",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "I8jPL",
+                      "name": "formBtnIcon",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "send",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "civbE",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#000000",
+          "layout": "vertical",
+          "padding": [
+            60,
+            80,
+            0,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "cX52f",
+              "name": "Footer Top",
+              "width": "fill_container",
+              "gap": 60,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "G2VUF",
+                  "name": "Footer Brand",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "P32fh",
+                      "name": "footerLogoRow",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "037oB",
+                          "name": "footerPillBg",
+                          "width": 32,
+                          "height": 32,
+                          "fill": "#00C100",
+                          "cornerRadius": 16,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "o9yTY",
+                              "name": "footerPillCheck",
+                              "fill": "#FFFFFF",
+                              "content": "✓",
+                              "fontFamily": "Inter",
+                              "fontSize": 16,
+                              "fontWeight": "bold"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gryPS",
+                          "name": "footerLogoTexts",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "BZ5qK",
+                              "name": "footerFarmacia",
+                              "fill": "#00C100",
+                              "content": "FARMACIA",
+                              "fontFamily": "Inter",
+                              "fontSize": 9,
+                              "fontWeight": "bold",
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "vPMy0",
+                              "name": "footerPragma",
+                              "fill": "#FFFFFF",
+                              "content": "PRAGMA",
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "bold",
+                              "letterSpacing": 1
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "48tXy",
+                      "name": "footerTagline",
+                      "fill": "#888888",
+                      "content": "Distribuidora farmacéutica mayorista. Comprometidos con la salud de El Salvador desde 2011.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Inkey",
+                      "name": "footerSocialRow",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "OwSNA",
+                          "name": "fbBtn",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "#1A1A1A",
+                          "cornerRadius": 6,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "JOy1g",
+                              "name": "fbIcon",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "facebook",
+                              "iconFontFamily": "lucide",
+                              "fill": "#888888"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VflU5",
+                          "name": "waBtn",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "#1A1A1A",
+                          "cornerRadius": 6,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "7SnwM",
+                              "name": "waIcon",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "message-circle",
+                              "iconFontFamily": "lucide",
+                              "fill": "#888888"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UUyE6",
+                  "name": "Footer Col Empresa",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wdHIg",
+                      "name": "footerCol1Title",
+                      "fill": "#FFFFFF",
+                      "content": "Empresa",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "bold",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "o2lKP",
+                      "name": "fc1l1",
+                      "fill": "#888888",
+                      "content": "Nosotros",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Jh1si",
+                      "name": "fc1l2",
+                      "fill": "#888888",
+                      "content": "Historia",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "rYom8",
+                      "name": "fc1l3",
+                      "fill": "#888888",
+                      "content": "Laboratorios",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rpEgu",
+                  "name": "Footer Col Servicios",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Kf2Y5",
+                      "name": "footerCol2Title",
+                      "fill": "#FFFFFF",
+                      "content": "Servicios",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "bold",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "kQyHR",
+                      "name": "fc2l1",
+                      "fill": "#888888",
+                      "content": "Venta al por mayor",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "HDqNa",
+                      "name": "fc2l2",
+                      "fill": "#888888",
+                      "content": "Rutas de entrega",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UXJ2F",
+                      "name": "fc2l3",
+                      "fill": "#888888",
+                      "content": "Catálogo de productos",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "xqL1F",
+                  "name": "Footer Col Contacto",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "7Omoi",
+                      "name": "footerCol3Title",
+                      "fill": "#FFFFFF",
+                      "content": "Contacto",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "bold",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "opAIA",
+                      "name": "fc3l1",
+                      "fill": "#888888",
+                      "content": "Santa Ana, El Salvador",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BjfC0",
+                      "name": "fc3l2",
+                      "fill": "#888888",
+                      "content": "+503 7822-0667",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wI3sK",
+                      "name": "fc3l3",
+                      "fill": "#888888",
+                      "content": "pragma@gmail.com",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "iB7xS",
+              "name": "Footer Divider",
+              "width": "fill_container",
+              "height": 1,
+              "fill": "#222222"
+            },
+            {
+              "type": "frame",
+              "id": "zlS83",
+              "name": "Footer Bottom",
+              "width": "fill_container",
+              "padding": [
+                20,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "FVRPy",
+                  "name": "footerCopy",
+                  "fill": "#555555",
+                  "content": "© 2024 Pragma Medicamentos. Todos los derechos reservados.",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "I7Iad",
+                  "name": "footerSpacer",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "transparent"
+                },
+                {
+                  "type": "text",
+                  "id": "h13EE",
+                  "name": "footerUrl",
+                  "fill": "#008100",
+                  "content": "pragmamed.com",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "bold"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

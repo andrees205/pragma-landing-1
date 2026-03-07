@@ -1,0 +1,30 @@
+{
+    "mcpServers": {
+        "pencil": {
+            "command": "pencil",
+            "args": [
+                "mcp-server"
+            ],
+            "env": {}
+        }
+    },
+    "visualSystem": {
+        "colors": {
+            "black": "#000000",
+            "darkGreen": "#008100",
+            "lightGreen": "#00C100",
+            "white": "#FFFFFF"
+        },
+        "typography": {
+            "headlines": {
+                "fontFamily": "Frock Black Italic",
+                "fontWeight": "Black",
+                "fontStyle": "Italic"
+            },
+            "body": {
+                "fontFamily": "Garet Book",
+                "fontWeight": "Book"
+            }
+        }
+    }
+}
