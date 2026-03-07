@@ -1,19 +1,65 @@
+import { useEffect, useRef, useState } from 'react'
 import lab1 from '../images/Mesa de trabajo 1.png'
 import lab2 from '../images/Mesa de trabajo 1_2.png'
 import lab3 from '../images/Mesa de trabajo 1_3.png'
 
-// Build a set large enough to fill any viewport before looping
+// ─── Tune these two constants to adjust the parallax feel ─────────────────────
+const SPEED_FACTOR = 0.5  // horizontal px shifted per 1 px of vertical scroll
+// ─────────────────────────────────────────────────────────────────────────────
+
 const baseLogos = [
   { src: lab1, alt: 'Laboratorio aliado 1' },
   { src: lab2, alt: 'Laboratorio aliado 2' },
   { src: lab3, alt: 'Laboratorio aliado 3' },
 ]
 
-// Repeat 4× so the track is wide; then we duplicate the whole track for the
-// seamless loop (animate -50% = exactly one full copy).
-const track = Array.from({ length: 4 }, () => baseLogos).flat()
+// 8 repetitions → ~6 300 px wide track, giving plenty of content on both
+// sides of the viewport for the full scroll range of the page.
+const logos = Array.from({ length: 8 }, () => baseLogos).flat()
 
 export default function LaboratoriosAliados() {
+  const [scrollY, setScrollY] = useState(0)
+  // Negative offset that centers the middle of the track in the viewport at
+  // scrollY = 0, so the track has content to reveal in both scroll directions.
+  const [baseOffset, setBaseOffset] = useState(0)
+  const trackRef = useRef(null)
+  const rafRef  = useRef(null)
+
+  // Measure the rendered track width once on mount and compute the center offset.
+  // Uses scrollWidth (not getBoundingClientRect) to get the unclipped track width
+  // even though the parent has overflow: hidden.
+  useEffect(() => {
+    if (!trackRef.current) return
+    const trackWidth = trackRef.current.scrollWidth
+    const vw        = window.innerWidth
+    setBaseOffset(-(trackWidth / 2 - vw / 2))
+  }, [])
+
+  // Attach a passive scroll listener and schedule state updates through
+  // requestAnimationFrame to avoid layout thrashing.
+  useEffect(() => {
+    const onScroll = () => {
+      if (rafRef.current) cancelAnimationFrame(rafRef.current)
+      rafRef.current = requestAnimationFrame(() => {
+        setScrollY(window.scrollY)
+      })
+    }
+
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      if (rafRef.current) cancelAnimationFrame(rafRef.current)
+    }
+  }, [])
+
+  // Core formula (matches the spec):
+  //   translateX = scrollPosition * speedFactor
+  // baseOffset centers the starting position so the effect works symmetrically.
+  //
+  //   scroll DOWN  → scrollY ↑  → translateX ↑  → track drifts RIGHT ✓
+  //   scroll UP    → scrollY ↓  → translateX ↓  → track drifts LEFT  ✓
+  const translateX = baseOffset + scrollY * SPEED_FACTOR
+
   return (
     <section className="bg-white py-14 border-y border-[#E8F5E8]">
       {/* Section header */}
@@ -34,39 +80,33 @@ export default function LaboratoriosAliados() {
         </p>
       </div>
 
-      {/* Marquee wrapper */}
+      {/* Scroll-linked parallax strip */}
       <div
         className="relative overflow-hidden"
-        aria-label="Carrusel de laboratorios aliados"
+        aria-label="Laboratorios aliados"
       >
-        {/* Left fade edge */}
+        {/* Left edge fade */}
         <div
           className="pointer-events-none absolute inset-y-0 left-0 z-10 w-28 lg:w-40"
-          style={{
-            background:
-              'linear-gradient(to right, #ffffff 0%, transparent 100%)',
-          }}
+          style={{ background: 'linear-gradient(to right, #ffffff 0%, transparent 100%)' }}
         />
-        {/* Right fade edge */}
+        {/* Right edge fade */}
         <div
           className="pointer-events-none absolute inset-y-0 right-0 z-10 w-28 lg:w-40"
-          style={{
-            background:
-              'linear-gradient(to left, #ffffff 0%, transparent 100%)',
-          }}
+          style={{ background: 'linear-gradient(to left, #ffffff 0%, transparent 100%)' }}
         />
 
-        {/*
-          The track is rendered twice side-by-side (track + track).
-          The keyframe animates from 0 → -50%, which is exactly one full
-          copy, creating a perfectly seamless loop.
-        */}
-        <div className="flex w-max animate-marquee items-center gap-16 px-8">
-          {[...track, ...track].map((logo, i) => (
-            <div
-              key={i}
-              className="flex items-center justify-center shrink-0"
-            >
+        {/* Logo track — translateX is driven entirely by scroll position */}
+        <div
+          ref={trackRef}
+          className="flex w-max items-center gap-16 py-4"
+          style={{
+            transform: `translateX(${translateX}px)`,
+            willChange: 'transform',
+          }}
+        >
+          {logos.map((logo, i) => (
+            <div key={i} className="flex items-center justify-center shrink-0">
               <img
                 src={logo.src}
                 alt={logo.alt}

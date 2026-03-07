@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Menu, X } from 'lucide-react'
-import logo from '../images/logo_pragma.png'
+import logo from '../images/logo_pragma1.png'
 
 const navLinks = [
   { label: 'Inicio', href: '#inicio' },

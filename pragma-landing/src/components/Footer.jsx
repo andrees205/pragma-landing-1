@@ -1,5 +1,5 @@
 import { Facebook, MessageCircle } from 'lucide-react'
-import logo from '../images/logo_pragma.png'
+import logo from '../images/logo_pragma1.png'
 
 const cols = [
   {
@@ -80,7 +80,7 @@ export default function Footer() {
       <div className="border-t border-[#222]">
         <div className="max-w-7xl mx-auto px-6 lg:px-20 py-5 flex flex-col sm:flex-row items-center justify-between gap-2">
           <p className="text-xs text-[#555]">
-            © 2024 Pragma Medicamentos. Todos los derechos reservados.
+            © 2026 Pragma Medicamentos. Todos los derechos reservados.
           </p>
           <a
             href="https://pragmamed.com"
